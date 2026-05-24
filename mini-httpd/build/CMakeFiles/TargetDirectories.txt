@@ -1,0 +1,7 @@
+/home/jim/桌面/programing/highC++/mini-httpd/build/CMakeFiles/mini-httpd.dir
+/home/jim/桌面/programing/highC++/mini-httpd/build/CMakeFiles/edit_cache.dir
+/home/jim/桌面/programing/highC++/mini-httpd/build/CMakeFiles/rebuild_cache.dir
+/home/jim/桌面/programing/highC++/mini-httpd/build/CMakeFiles/list_install_components.dir
+/home/jim/桌面/programing/highC++/mini-httpd/build/CMakeFiles/install.dir
+/home/jim/桌面/programing/highC++/mini-httpd/build/CMakeFiles/install/local.dir
+/home/jim/桌面/programing/highC++/mini-httpd/build/CMakeFiles/install/strip.dir
